@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Document</title>
+</head>
+<body>
+   <h1>Hello World</h1>
+   <button onclick="handleShow()">Show</button>
+   <button onclick="handleHide()">Hide</button>
+   <h1 id="sample"></h1>
+   <h2 id="dummy"></h2>
+
+   <script>
+
+      function handleShow(){
+             document.getElementById("sample").textContent = "Welcome"
+     document.getElementById("dummy").textContent = "TO JS"
+      }
+
+      function handleHide(){
+          document.getElementById("sample").textContent = ""
+     document.getElementById("dummy").textContent = ""
+      }
+   
+ 
+
+   </script>
+</body>
+</html>

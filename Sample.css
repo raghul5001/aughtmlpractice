@@ -1,0 +1,8 @@
+.wrapsss{
+  display: flex;
+  justify-content: space-evenly;
+  background-color: aqua;
+  position: fixed;
+  width: 100%;
+  top: 0;
+}
